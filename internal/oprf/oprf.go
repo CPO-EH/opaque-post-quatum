@@ -16,8 +16,8 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
 )
 
 // Identifier of the OPRF compatible cipher suite to be used.

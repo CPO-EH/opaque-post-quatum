@@ -15,8 +15,8 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 // ServerKeyMaterial holds the server's long-term identity and key material for OPAQUE registration and authentication

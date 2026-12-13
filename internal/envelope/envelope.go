@@ -12,10 +12,10 @@ package envelope
 import (
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/ake"
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/ake"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
 )
 
 // Envelope represents the OPAQUE envelope.

@@ -24,8 +24,8 @@ package opaque_test
 import (
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 )
 
 // TestTamper_ContextMismatch proves that mismatched configuration contexts cause authentication failure, ensuring domain separation is enforced.

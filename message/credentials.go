@@ -11,7 +11,7 @@ package message
 import (
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 // CredentialRequest represents a credential request message.

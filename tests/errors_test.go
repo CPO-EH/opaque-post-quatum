@@ -14,8 +14,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 )
 
 // TestErrorJoin_IsAndAs confirms joined high-level errors preserve discoverability of both protocol codes and root causes so applications can react safely.

@@ -11,7 +11,7 @@ package opaque_test
 import (
 	"testing"
 
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 )
 
 // TestClearScalar_Basic verifies that secret scalars are wiped and pointer cleared, which is vital to avoid lingering key material after use.

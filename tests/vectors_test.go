@@ -22,10 +22,10 @@ import (
 	"github.com/bytemare/hash"
 	"github.com/bytemare/ksf"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/oprf"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/oprf"
 )
 
 type ByteToHex []byte

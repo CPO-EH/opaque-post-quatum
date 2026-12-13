@@ -17,13 +17,13 @@ import (
 	"github.com/bytemare/ecc"
 	"github.com/bytemare/ksf"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/tag"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 
-	internalKSF "github.com/bytemare/opaque/internal/ksf"
+	internalKSF "github.com/CPO-EH/opaque-post-quatum/internal/ksf"
 )
 
 // TestNewClient_DefaultConfiguration guarantees that passing nil configuration falls back to the hardened defaults, which is essential so applications relying on the safe baseline do not accidentally run with zeroed parameters.

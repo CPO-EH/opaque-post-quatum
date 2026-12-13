@@ -19,8 +19,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal/kem"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal/kem"
 )
 
 // This file is only compiled with the opaque_kat build tag, which lets the tests fix the randomness of the server's

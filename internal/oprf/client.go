@@ -14,8 +14,8 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
 )
 
 const panicHTGFmt = "%s: hash to group returned identity for input %q and dst %q"

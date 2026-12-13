@@ -14,10 +14,10 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/envelope"
-	"github.com/bytemare/opaque/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/envelope"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
 )
 
 // Keys contains all the output keys from the masking mechanism.

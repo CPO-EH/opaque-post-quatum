@@ -15,8 +15,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 )
 
 var hybridKEMs = []opaque.KEM{opaque.MLKEM768, opaque.MLKEM1024}

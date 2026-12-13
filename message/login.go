@@ -12,7 +12,7 @@ package message
 import (
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 // KE1 is the first message of the login flow, created by the client and sent to the server.

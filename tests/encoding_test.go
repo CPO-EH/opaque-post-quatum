@@ -14,9 +14,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 // TestEncodeVectorLenPanic ensures the helper panics when asked to encode lengths beyond the supported width, guarding against silent truncation of variable-length fields.

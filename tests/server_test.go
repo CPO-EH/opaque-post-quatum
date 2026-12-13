@@ -12,9 +12,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 )
 
 /*

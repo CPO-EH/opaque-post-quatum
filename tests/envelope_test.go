@@ -12,8 +12,8 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/envelope"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/envelope"
 )
 
 func assertEnvelopeRecover(

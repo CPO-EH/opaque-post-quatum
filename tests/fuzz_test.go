@@ -21,9 +21,9 @@ import (
 	"github.com/bytemare/ecc"
 	"github.com/bytemare/ksf"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/oprf"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/oprf"
 )
 
 const fmtGotValidInput = "got %q but input is valid"

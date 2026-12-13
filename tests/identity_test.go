@@ -12,8 +12,8 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 )
 
 // TestIdentityFallbackProtocol verifies that nil client/server identities fall back to the corresponding public keys

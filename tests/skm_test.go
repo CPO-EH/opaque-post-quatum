@@ -17,9 +17,9 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 // TestServerInit_NoKeyMaterial confirms that servers without provisioned key material refuse both SetKeyMaterial calls and key exchange, preventing uninitialized deployments from servicing requests.

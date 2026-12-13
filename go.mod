@@ -1,4 +1,4 @@
-module github.com/bytemare/opaque
+module github.com/CPO-EH/opaque-post-quatum
 
 go 1.26
 

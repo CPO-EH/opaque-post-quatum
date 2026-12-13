@@ -1,19 +1,14 @@
-# OPAQUE
+# OPAQUE post-quantum
 
-This is a fork of [bytemare/opaque](https://github.com/bytemare/opaque) that adds
-a hybrid post-quantum key exchange (3DH combined with ML-KEM). The classical
-RFC 9807 behavior is unchanged and remains the default. See
-[Post-quantum hybrid mode](#post-quantum-hybrid-mode) for what was added and why.
-The badges below refer to the upstream project.
+[![Go Reference](https://pkg.go.dev/badge/github.com/CPO-EH/opaque-post-quatum.svg)](https://pkg.go.dev/github.com/CPO-EH/opaque-post-quatum)
 
-[![CI](https://github.com/bytemare/opaque/actions/workflows/wf-analysis.yaml/badge.svg)](https://github.com/bytemare/opaque/actions/workflows/wf-analysis.yaml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/bytemare/opaque.svg)](https://pkg.go.dev/github.com/bytemare/opaque)
-[![codecov](https://codecov.io/gh/bytemare/opaque/branch/main/graph/badge.svg?token=5bQfB0OctA)](https://codecov.io/gh/bytemare/opaque)
-[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/bytemare/opaque/badge)](https://scorecard.dev/viewer/?uri=github.com/bytemare/opaque)
+This project adds a hybrid post-quantum key exchange (3DH combined with ML-KEM)
+to OPAQUE. The classical RFC 9807 behavior is unchanged and remains the
+default. See [Post-quantum hybrid mode](#post-quantum-hybrid-mode) for what was
+added and why.
 
 ```go
-  import "github.com/bytemare/opaque"
+import opaque "github.com/CPO-EH/opaque-post-quatum"
 ```
 
 This package implements [OPAQUE (RFC 9807)](https://datatracker.ietf.org/doc/rfc9807),
@@ -21,10 +16,17 @@ the augmented password-authenticated key exchange (aPAKE) protocol that is
 secure against pre-computation attacks. It enables a client to authenticate to
 a server without ever revealing its password to the server.
 
-This implementation is developed and maintained by one of the authors of the
-[RFC](https://datatracker.ietf.org/doc/rfc9807). It has not been independently audited,
-and even though great care about security and performance has been taken, it
-comes with no warranty.
+## Origin
+
+This is a fork of [bytemare/opaque](https://github.com/bytemare/opaque), written
+by Daniel Bourdrez, one of the authors of RFC 9807. The classical protocol code
+comes from that project and keeps its copyright and MIT license. The fork has
+since diverged to add the post-quantum mode and is maintained separately, under
+its own module path. The original author has not reviewed the post-quantum
+additions and is not involved in this project.
+
+Neither the original code nor the additions of this fork have been
+independently audited, and the code comes with no warranty.
 
 ## What is OPAQUE?
 
@@ -43,9 +45,9 @@ comes with no warranty.
 - [OPAQUE in WhatsApp](https://www.whatsapp.com/security/WhatsApp_Security_Encrypted_Backups_Whitepaper.pdf)
   to enable end-to-end encrypted backups.
 
-## Documentation [![Go Reference](https://pkg.go.dev/badge/github.com/bytemare/opaque.svg)](https://pkg.go.dev/github.com/bytemare/opaque)
+## Documentation
 
-You can find the documentation and usage examples in [the package doc](https://pkg.go.dev/github.com/bytemare/opaque).
+You can find the documentation and usage examples in [the package doc](https://pkg.go.dev/github.com/CPO-EH/opaque-post-quatum).
 
 ## Post-quantum hybrid mode
 
@@ -89,13 +91,15 @@ value. Records created during registration do not change, so users registered
 with a classical configuration can log in with the hybrid one without
 registering again.
 
-Because this fork keeps the module path `github.com/bytemare/opaque`, point Go
-to it with a replace directive:
+To add it to a project:
 
 ```shell
-go mod edit -replace github.com/bytemare/opaque=github.com/CPO-EH/opaque-post-quatum@main
-go mod tidy
+go get github.com/CPO-EH/opaque-post-quatum@main
 ```
+
+The package name is `opaque`. Since the last element of the import path is
+not a valid Go identifier, import it with an explicit name, as shown at the top
+of this page.
 
 ### Protocol changes
 
@@ -223,20 +227,7 @@ the server in the style of KEMTLS, and a post-quantum OPRF.
 ## Versioning
 
 [SemVer](https://semver.org) is used for versioning. For the versions
-available, see the [tags on the repository](https://github.com/bytemare/opaque/tags).
-
-## Release Integrity (SLSA Level 3)
-This section describes the upstream bytemare/opaque releases, not this fork. Upstream releases are built with the reusable [bytemare/slsa](https://github.com/bytemare/slsa) workflow and ship the evidence required for SLSA Level 3 compliance:
-
-- Artifacts are uploaded to the release page, and include the deterministic source archive plus subjects.sha256, signed SBOM (sbom.cdx.json), GitHub provenance (*.intoto.jsonl), a reproducibility report (verification.json), and a signed Verification Summary Attestation (verification-summary.attestation.json[.bundle]).
-- All artifacts are signed using [Sigstore](https://sigstore.dev) with transparency via [Rekor](https://rekor.sigstore.dev).
-- Verification (or see the latest docs at [bytemare/slsa](https://github.com/bytemare/slsa)):
-```shell
-curl -sSL https://raw.githubusercontent.com/bytemare/slsa/main/verify-release.sh -o verify-release.sh
-chmod +x verify-release.sh
-./verify-release.sh --repo <owner>/<repo> --tag <tag> --mode full --signer-repo bytemare/slsa
-```
-Run again with `--mode reproduce` to build in a container, or `--mode vsa` to validate just the verification summary.
+available, see the [tags on the repository](https://github.com/CPO-EH/opaque-post-quatum/tags).
 
 ## Contributing
 

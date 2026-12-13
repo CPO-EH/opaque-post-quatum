@@ -19,9 +19,9 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/oprf"
-	"github.com/bytemare/opaque/internal/tag"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/oprf"
+	"github.com/CPO-EH/opaque-post-quatum/internal/tag"
 )
 
 type oprfVector struct {

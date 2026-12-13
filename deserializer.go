@@ -13,8 +13,8 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 )
 
 // Deserializer exposes the message deserialization methods.

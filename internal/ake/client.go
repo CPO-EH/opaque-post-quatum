@@ -11,8 +11,8 @@ package ake
 import (
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 )
 
 // Start initiates the 3DH protocol, and returns a KE1 message with clientInfo. kemKey is the client's ephemeral KEM

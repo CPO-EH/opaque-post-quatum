@@ -17,9 +17,9 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
 )
 
 const testErrValidConf = "unexpected error on valid configuration: %v"

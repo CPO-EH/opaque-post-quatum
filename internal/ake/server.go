@@ -11,8 +11,8 @@ package ake
 import (
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 )
 
 // Respond produces a 3DH server response message. In hybrid mode, ke2 must already hold the KEM ciphertext and

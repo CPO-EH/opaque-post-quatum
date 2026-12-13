@@ -21,14 +21,14 @@ import (
 	"github.com/bytemare/ecc"
 	"github.com/bytemare/ksf"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/ake"
-	"github.com/bytemare/opaque/internal/encoding"
-	"github.com/bytemare/opaque/internal/kem"
-	"github.com/bytemare/opaque/internal/oprf"
-	"github.com/bytemare/opaque/message"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/ake"
+	"github.com/CPO-EH/opaque-post-quatum/internal/encoding"
+	"github.com/CPO-EH/opaque-post-quatum/internal/kem"
+	"github.com/CPO-EH/opaque-post-quatum/internal/oprf"
+	"github.com/CPO-EH/opaque-post-quatum/message"
 
-	internalKSF "github.com/bytemare/opaque/internal/ksf"
+	internalKSF "github.com/CPO-EH/opaque-post-quatum/internal/ksf"
 )
 
 // Group identifies a supported group configuration for OPRF or AKE.

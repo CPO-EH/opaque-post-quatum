@@ -15,10 +15,10 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque"
-	"github.com/bytemare/opaque/internal"
+	"github.com/CPO-EH/opaque-post-quatum"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
 
-	internalKSF "github.com/bytemare/opaque/internal/ksf"
+	internalKSF "github.com/CPO-EH/opaque-post-quatum/internal/ksf"
 )
 
 func setClientSecretKeyShare(t *testing.T, client *opaque.Client, share *ecc.Scalar) {

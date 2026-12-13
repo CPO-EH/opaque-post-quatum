@@ -13,7 +13,7 @@ import (
 
 	"github.com/bytemare/ksf"
 
-	internalKSF "github.com/bytemare/opaque/internal/ksf"
+	internalKSF "github.com/CPO-EH/opaque-post-quatum/internal/ksf"
 )
 
 // TestKSFOptionsSet_InvalidParameterValues ensures invalid parameter values are rejected before any underlying KSF can panic.

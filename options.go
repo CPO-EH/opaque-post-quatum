@@ -14,9 +14,9 @@ import (
 
 	"github.com/bytemare/ecc"
 
-	"github.com/bytemare/opaque/internal"
-	"github.com/bytemare/opaque/internal/kem"
-	"github.com/bytemare/opaque/internal/ksf"
+	"github.com/CPO-EH/opaque-post-quatum/internal"
+	"github.com/CPO-EH/opaque-post-quatum/internal/kem"
+	"github.com/CPO-EH/opaque-post-quatum/internal/ksf"
 )
 
 // ServerOptions override the secure default values or internally generated values.
