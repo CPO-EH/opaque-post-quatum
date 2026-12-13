@@ -93,7 +93,7 @@ Because this fork keeps the module path `github.com/bytemare/opaque`, point Go
 to it with a replace directive:
 
 ```shell
-go mod edit -replace github.com/bytemare/opaque=github.com/CPO-EH/opaque@main
+go mod edit -replace github.com/bytemare/opaque=github.com/CPO-EH/opaque-post-quatum@main
 go mod tidy
 ```
 
