@@ -17,3 +17,6 @@ require (
 	golang.org/x/crypto v0.49.0 // indirect
 	golang.org/x/sys v0.42.0 // indirect
 )
+
+// Versions inherited from bytemare/opaque, which declare its module path.
+retract [v0.6.0, v0.18.0]

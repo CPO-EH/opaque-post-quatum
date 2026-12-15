@@ -94,7 +94,7 @@ registering again.
 To add it to a project:
 
 ```shell
-go get github.com/CPO-EH/opaque-post-quatum@main
+go get github.com/CPO-EH/opaque-post-quatum@latest
 ```
 
 The package name is `opaque`. Since the last element of the import path is
